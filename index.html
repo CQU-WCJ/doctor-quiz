@@ -461,7 +461,7 @@
   function home() {
     mode = ''
     try { history.replaceState(null, '', location.href.split('#')[0]) } catch { }
-    show('<div class="tag">明日方舟　/　好友默契挑战</div><h1>你有多懂我？</h1><p>答完 12 道题，发到 QQ 空间让好友猜。</p><label>你的昵称<input id="nick" maxlength="16" placeholder="选填" value="' + esc(mine?.name || nick) + '"></label>' + button('create', mine ? '重新出题' : '开始出题', 'primary') + (mine ? button('share', '查看我的挑战') : '') + button('join', '输入挑战码'), true)
+    show('<div class="tag">明日方舟　/　好友默契挑战</div><h1>你有多懂我？</h1><p>填写你的答案后，发给好友让他们猜吧</p><label>你的昵称<input id="nick" maxlength="16" placeholder="选填" value="' + esc(mine?.name || nick) + '"></label>' + button('create', mine ? '重新出题' : '开始出题', 'primary') + (mine ? button('share', '查看我的挑战') : '') + button('join', '输入挑战码'), true)
   }
   function start(type) {
     mode = type; answers = []; step = 0; question()
